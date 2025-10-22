@@ -26,3 +26,9 @@ def test_multiple_duplicates():
 
 def test_special_characters():
     assert dedupe_header(["col-1", "col-1", "col_2"]) == ["col-1", "col-1.1", "col_2"]
+
+def test_add_numbers():
+    from app.app import add_numbers
+    assert add_numbers(2, 3) == 5
+    assert add_numbers(-1, 1) == 0
+    assert add_numbers(0, 0) == 0

@@ -27,8 +27,22 @@ def dedupe_header(columns: List[str]) -> List[str]:
     
     return result
 
-# 主程序入口（可选）
+def add_numbers(a: int, b: int) -> int:
+    """Add two numbers and return the result."""
+    return a + b
+
 if __name__ == "__main__":
     sample_headers = ["id", "name", "id", "name", "name"]
     print("Original:", sample_headers)
     print("Deduplicated:", dedupe_header(sample_headers))
+
+def add_numbers(a: int, b: int) -> int:
+    """Add two numbers and return the result."""
+    return a + b
+
+if __name__ == "__main__":
+    sample_headers = ["id", "name", "id", "name", "name"]
+    print("Original:", sample_headers)
+    print("Deduplicated:", dedupe_header(sample_headers))
+    
+    print("Addition test:", add_numbers(5, 3))
